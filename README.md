@@ -17,7 +17,7 @@ Presented at **ICML2026 (spotlight)**.
 Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/fredhastedt/MORetro.git
+git clone https://github.com/OptiMaL-PSE-Lab/MORetro.git
 cd MORetro
 uv sync --extra cpu   # CPU
 uv sync --extra gpu   # GPU (CUDA 11.8)
@@ -35,7 +35,7 @@ brew install graphviz           # macOS
 Requires [Docker](https://docs.docker.com/get-docker/). For GPU runs, `nvidia-smi` must be available on the host machine.
 
 ```bash
-git clone https://github.com/fredhastedt/MORetro.git
+git clone https://github.com/OptiMaL-PSE-Lab/MORetro.git
 cd MORetro
 docker compose build          # CPU
 docker compose --profile gpu build  # GPU
